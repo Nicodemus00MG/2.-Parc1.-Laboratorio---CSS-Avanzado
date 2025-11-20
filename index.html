@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio 2 - CSS Avanzado con Bootstrap 5</title>
+    
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="css/styles.css">
+            <!-- Paso 1: Estructura del archivo -->
+            <h3 class="step-title">Paso 1: Estructura del Archivo con Bootstrap</h3>
+            <p class="text-muted">
+                Este archivo incluye Bootstrap 5.3 mediante CDN y utiliza el sistema de contenedores de Bootstrap.
+            </p>
+            
+            <!-- Paso 2: Uso de form-control -->
+            <h3 class="step-title">Paso 2: Uso de la Clase <code>form-control</code></h3>
+            <p class="text-muted">
+                La clase <code>form-control</code> proporciona estilos predefinidos para inputs, 
+                incluyendo bordes redondeados, padding adecuado y efectos de focus.
+            </p>
+            
+            <form>
+                <!-- Input de Nombre -->
+                <div class="mb-3">
+                    <label for="inputNombre" class="form-label">Nombre Completo</label>
+                    <input type="text" class="form-control" id="inputNombre" placeholder="Ingrese su nombre completo">
+                    <div class="form-text">Este campo utiliza la clase <code>form-control</code> para el estilo.</div>
+                </div>
+                
+                <!-- Input de Email -->
+                <div class="mb-3">
+                    <label for="inputEmail" class="form-label">Correo Electrónico</label>
+                    <input type="email" class="form-control" id="inputEmail" placeholder="ejemplo@correo.com">
+                </div>
+                
+                <!-- Input de Contraseña -->
+                <div class="mb-3">
+                    <label for="inputPassword" class="form-label">Contraseña</label>
+                    <input type="password" class="form-control" id="inputPassword" placeholder="Ingrese su contraseña">
+                </div>
+                
+                <!-- Textarea -->
+                <div class="mb-3">
+                    <label for="textareaMensaje" class="form-label">Mensaje</label>
+                    <textarea class="form-control" id="textareaMensaje" rows="3" placeholder="Escriba su mensaje aquí..."></textarea>
+                </div>
+                
+                <!-- Paso 3: form-check y derivados -->
+                <h3 class="step-title">Paso 3: Uso de <code>form-check</code> para Radio Buttons y Checkbox</h3>
+                <p class="text-muted">
+                    Las clases <code>form-check</code>, <code>form-check-input</code> y <code>form-check-label</code>
+                    proporcionan estilos consistentes para checkboxes y radio buttons.
+                </p>
+                
+                <!-- Checkboxes -->
+                <div class="mb-3">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="checkTerminos">
+                        <label class="form-check-label" for="checkTerminos">
+                            Acepto los términos y condiciones
+                        </label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="checkNewsletter">
+                        <label class="form-check-label" for="checkNewsletter">
+                            Deseo recibir noticias y actualizaciones
+                        </label>
+                    </div>
+                </div>
+                
+                <!-- Radio Buttons -->
+                <div class="mb-3">
+                    <label class="form-label">Género</label>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="radioGenero" id="radioMasculino" value="masculino">
+                        <label class="form-check-label" for="radioMasculino">
+                            Masculino
+                        </label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="radioGenero" id="radioFemenino" value="femenino">
+                        <label class="form-check-label" for="radioFemenino">
+                            Femenino
+                        </label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="radioGenero" id="radioOtro" value="otro">
+                        <label class="form-check-label" for="radioOtro">
+                            Otro
+                        </label>
+                    </div>
+                </div>
+                
+                <!-- Botón de Envío -->
+                <button type="submit" class="btn btn-primary">Enviar Formulario</button>
+            </form>
+        </div>
+
+        <!-- =================================================================== -->
+        <!-- PARTE 2: CREAR UN FORMULARIO INLINE CON BOOTSTRAP -->
+        <!-- =================================================================== -->
+        <div class="section-header">
+            <h2 class="mb-0">PARTE 2: Crear un Formulario Inline con Bootstrap</h2>
+        </div>
+        
+        <div class="parte-container">
+            <!-- Paso 1: Distribución Inline -->
+            <h3 class="step-title">Paso 1: Uso de la Distribución Inline</h3>
+            <p class="text-muted">
+                Utilizamos las clases de grid de Bootstrap (<code>row</code> y <code>col</code>) 
+                para distribuir elementos horizontalmente.
+            </p>
+            
+            <!-- Paso 2: Añadir elementos al formulario -->
+            <h3 class="step-title">Paso 2: Añadir Elementos al Formulario</h3>
+            <form>
+                <div class="row g-3 align-items-center">
+                    <!-- Primer Input -->
+                    <div class="col-auto">
+                        <label for="inlineNombre" class="visually-hidden">Nombre</label>
+                        <input type="text" class="form-control" id="inlineNombre" placeholder="Nombre">
+                    </div>
+                    
+                    <!-- Segundo Input -->
+                    <div class="col-auto">
+                        <label for="inlineApellido" class="visually-hidden">Apellido</label>
+                        <input type="text" class="form-control" id="inlineApellido" placeholder="Apellido">
+                    </div>
+                    
+                    <!-- Botón -->
+                    <div class="col-auto">
+                        <button type="submit" class="btn btn-primary">Enviar</button>
+                    </div>
+                </div>
+                
+                <div class="form-text mt-2">
+                    <strong>Concepto:</strong> La clase <code>row</code> crea un contenedor flexible, 
+                    <code>col-auto</code> ajusta el ancho automáticamente, y <code>g-3</code> añade espaciado entre columnas.
+                </div>
+            </form>
+        </div>
+
+        <!-- =================================================================== -->
+        <!-- PARTE 3: GRUPOS DE INPUTS -->
+        <!-- =================================================================== -->
+        <div class="section-header">
+            <h2 class="mb-0">PARTE 3: Grupos de Inputs</h2>
+        </div>
+        
+        <div class="parte-container">
+            <!-- Paso 1: input-group -->
+            <h3 class="step-title">Paso 1: Uso de <code>input-group</code></h3>
+            <p class="text-muted">
+                <code>input-group</code> combina inputs con texto adicional (prefijos o sufijos) 
+                creando un elemento visual unificado.
+            </p>
+            
+            <div class="input-group mb-3">
+                <span class="input-group-text">@</span>
+                <input type="text" class="form-control" placeholder="Usuario">
+            </div>
+            
+            <!-- Paso 2: input-group-text -->
+            <h3 class="step-title">Paso 2: Uso de <code>input-group-text</code></h3>
+            <p class="text-muted">
+                Podemos colocar el texto antes o después del input según la necesidad del diseño.
+            </p>
+            
+            <!-- Texto antes del input -->
+            <div class="input-group mb-3">
+                <span class="input-group-text">https://</span>
+                <input type="text" class="form-control" placeholder="www.ejemplo.com">
+            </div>
+            
+            <!-- Texto después del input -->
+            <div class="input-group mb-3">
+                <input type="text" class="form-control" placeholder="Precio">
+                <span class="input-group-text">.00</span>
+            </div>
+            
+            <!-- Texto antes y después -->
+            <div class="input-group mb-3">
+                <span class="input-group-text">$</span>
+                <input type="text" class="form-control" placeholder="0.00">
+                <span class="input-group-text">.00</span>
+            </div>
+            
+            <!-- Paso 3: Tamaños con sm y lg -->
+            <h3 class="step-title">Paso 3: Manejo de Tamaños con <code>input-group-sm</code> y <code>input-group-lg</code></h3>
+            <p class="text-muted">
+                Bootstrap proporciona modificadores de tamaño para adaptar los grupos de inputs.
+            </p>
+            
+            <!-- Tamaño pequeño -->
+            <div class="input-group input-group-sm mb-3">
+                <span class="input-group-text">Pequeño</span>
+                <input type="text" class="form-control" placeholder="Input pequeño">
+            </div>
+            
+            <!-- Tamaño normal (por defecto) -->
+            <div class="input-group mb-3">
+                <span class="input-group-text">Normal</span>
+                <input type="text" class="form-control" placeholder="Input normal">
+            </div>
+            
+            <!-- Tamaño grande -->
+            <div class="input-group input-group-lg mb-3">
+                <span class="input-group-text">Grande</span>
+                <input type="text" class="form-control" placeholder="Input grande">
+            </div>
+            
+            <!-- Paso 4: Uso de buttons en lugar de labels -->
+            <h3 class="step-title">Paso 4: Uso de Buttons - Simulación de Búsqueda</h3>
+            <p class="text-muted">
+                Los botones pueden integrarse en <code>input-group</code> para crear interfaces interactivas.
+            </p>
+            
+            <div class="input-group mb-3">
+                <input type="text" class="form-control" placeholder="Buscar...">
+                <button class="btn btn-outline-primary" type="button">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
+                        <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/>
+                    </svg>
+                    Buscar
+                </button>
+            </div>
+            
+            <div class="form-text">
+                <strong>Concepto:</strong> Esta combinación es común en barras de búsqueda, 
+                donde el input y el botón de acción se presentan como una unidad visual.
+            </div>
+        </div>
+
+        <!-- =================================================================== -->
+        <!-- PARTE 4: MANEJO Y PERSONALIZACIÓN DE CHECKBOX Y RADIO BUTTONS -->
+        <!-- =================================================================== -->
+        <div class="section-header">
+            <h2 class="mb-0">PARTE 4: Manejo y Personalización de Checkbox y Radio Buttons</h2>
+        </div>
+        
+        <div class="parte-container">
+            <!-- Paso 1: Habilitados y Deshabilitados -->
+            <h3 class="step-title">Paso 1: Checkbox y Radio Buttons Habilitados/Deshabilitados</h3>
+            <p class="text-muted">
+                El atributo <code>disabled</code> desactiva la interacción y cambia el estilo visual.
+            </p>
+            
+            <!-- Checkboxes -->
+            <div class="mb-3">
+                <label class="form-label">Checkboxes:</label>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="checkHabilitado" checked>
+                    <label class="form-check-label" for="checkHabilitado">
+                        Checkbox Habilitado (checked)
+                    </label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="checkDeshabilitado" disabled>
+                    <label class="form-check-label" for="checkDeshabilitado">
+                        Checkbox Deshabilitado
+                    </label>
+                </div>
+            </div>
+            
+            <!-- Radio Buttons -->
+            <div class="mb-3">
+                <label class="form-label">Radio Buttons:</label>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="radioEstado" id="radioHabilitado" checked>
+                    <label class="form-check-label" for="radioHabilitado">
+                        Radio Button Habilitado (checked)
+                    </label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="radioEstado" id="radioDeshabilitado" disabled>
+                    <label class="form-check-label" for="radioDeshabilitado">
+                        Radio Button Deshabilitado
+                    </label>
+                </div>
+            </div>
+            
+            <!-- Paso 2: Inline -->
+            <h3 class="step-title">Paso 2: Checkbox y Radio Buttons Inline</h3>
+            <p class="text-muted">
+                La clase <code>form-check-inline</code> organiza los elementos horizontalmente.
+            </p>
+            
+            <!-- Checkboxes inline -->
+            <div class="mb-3">
+                <label class="form-label d-block">Checkboxes Inline:</label>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="checkInline1" value="opcion1">
+                    <label class="form-check-label" for="checkInline1">Opción 1</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="checkInline2" value="opcion2">
+                    <label class="form-check-label" for="checkInline2">Opción 2</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="checkInline3" value="opcion3">
+                    <label class="form-check-label" for="checkInline3">Opción 3</label>
+                </div>
+            </div>
+            
+            <!-- Radio buttons inline -->
+            <div class="mb-3">
+                <label class="form-label d-block">Radio Buttons Inline:</label>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="radioInline" id="radioInline1" value="opcion1">
+                    <label class="form-check-label" for="radioInline1">Opción A</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="radioInline" id="radioInline2" value="opcion2">
+                    <label class="form-check-label" for="radioInline2">Opción B</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="radioInline" id="radioInline3" value="opcion3">
+                    <label class="form-check-label" for="radioInline3">Opción C</label>
+                </div>
+            </div>
+            
+            <!-- Paso 3: Personalización de Checkbox -->
+            <h3 class="step-title">Paso 3: Personalización de Checkbox</h3>
+            <p class="text-muted">
+                Bootstrap 5 proporciona switches como alternativa visual a los checkboxes tradicionales.
+            </p>
+            
+            <div class="mb-3">
+                <div class="form-check form-switch">
+                    <input class="form-check-input" type="checkbox" id="switchPersonalizado1" checked>
+                    <label class="form-check-label" for="switchPersonalizado1">
+                        Switch Personalizado Activado
+                    </label>
+                </div>
+                <div class="form-check form-switch">
+                    <input class="form-check-input" type="checkbox" id="switchPersonalizado2">
+                    <label class="form-check-label" for="switchPersonalizado2">
+                        Switch Personalizado Desactivado
+                    </label>
+                </div>
+            </div>
+            
+            <!-- Paso 4: Personalizar Radio Buttons -->
+            <h3 class="step-title">Paso 4: Personalizar Radio Buttons</h3>
+            <p class="text-muted">
+                Ejemplos de radio buttons personalizados con diferentes configuraciones.
+            </p>
+            
+            <!-- Radio buttons personalizados estándar -->
+            <div class="mb-3">
+                <label class="form-label">Radio Buttons Personalizados:</label>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="radioPersonalizado" id="radioCustom1" checked>
+                    <label class="form-check-label" for="radioCustom1">
+                        Primera Opción (Seleccionada)
+                    </label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="radioPersonalizado" id="radioCustom2">
+                    <label class="form-check-label" for="radioCustom2">
+                        Segunda Opción
+                    </label>
+                </div>
+            </div>
+            
+            <!-- Radio buttons inline personalizados -->
+            <div class="mb-3">
+                <label class="form-label d-block">Radio Buttons Personalizados Inline:</label>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="radioCustomInline" id="radioCustomInline1" value="si">
+                    <label class="form-check-label" for="radioCustomInline1">Sí</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="radioCustomInline" id="radioCustomInline2" value="no">
+                    <label class="form-check-label" for="radioCustomInline2">No</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="radioCustomInline" id="radioCustomInline3" value="tal-vez">
+                    <label class="form-check-label" for="radioCustomInline3">Tal Vez</label>
+                </div>
+            </div>
+            
+            <!-- Paso 5: Personalizar Selects -->
+            <h3 class="step-title">Paso 5: Personalizar Selects</h3>
+            <p class="text-muted">
+                La clase <code>form-select</code> proporciona estilos consistentes para elementos select.
+            </p>
+            
+            <!-- Select personalizado normal -->
+            <div class="mb-3">
+                <label for="selectPersonalizado" class="form-label">Select Personalizado (Tamaño Normal)</label>
+                <select class="form-select" id="selectPersonalizado">
+                    <option selected>Seleccione una opción...</option>
+                    <option value="1">Opción 1</option>
+                    <option value="2">Opción 2</option>
+                    <option value="3">Opción 3</option>
+                    <option value="4">Opción 4</option>
+                </select>
+            </div>
+            
+            <!-- Select pequeño -->
+            <div class="mb-3">
+                <label for="selectSmall" class="form-label">Select Pequeño</label>
+                <select class="form-select form-select-sm" id="selectSmall">
+                    <option selected>Seleccione...</option>
+                    <option value="1">Ecuador</option>
+                    <option value="2">Colombia</option>
+                    <option value="3">Perú</option>
+                    <option value="4">Chile</option>
+                </select>
+            </div>
+            
+            <!-- Select grande -->
+            <div class="mb-3">
+                <label for="selectLarge" class="form-label">Select Grande</label>
+                <select class="form-select form-select-lg" id="selectLarge">
+                    <option selected>Seleccione...</option>
+                    <option value="1">Pequeña</option>
+                    <option value="2">Mediana</option>
+                    <option value="3">Grande</option>
+                    <option value="4">Extra Grande</option>
+                </select>
+            </div>
+            
+            <div class="alert alert-info" role="alert">
+                <strong>Concepto Clave:</strong> Las clases <code>form-select-sm</code> y <code>form-select-lg</code> 
+                ajustan el tamaño del elemento select para adaptarse a diferentes contextos de diseño.
+            </div>
+        </div>
+
+        <!-- =================================================================== -->
+        <!-- SECCIÓN DE PREGUNTAS/ACTIVIDADES -->
+        <!-- =================================================================== -->
+        <div class="section-header">
+            <h2 class="mb-0">SECCIÓN DE PREGUNTAS/ACTIVIDADES</h2>
+        </div>
+        
+        <div class="parte-container">
+            <h3 class="step-title">Actividad 1: Formulario con Sistema Grid de Bootstrap</h3>
+            <p class="text-muted">
+                Formulario reorganizado usando <code>row</code> y <code>col</code> para crear un diseño en grid.
+            </p>
+            
+            <!-- Formulario con Grid -->
+            <div class="formulario-grid">
+                <form>
+                    <div class="row g-3">
+                        <!-- Primera fila: Nombre y Contraseña -->
+                        <div class="col-md-6">
+                            <label for="gridNombre" class="form-label">Nombre</label>
+                            <input type="text" class="form-control" id="gridNombre" placeholder="Nombre">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="gridContrasena" class="form-label">Contraseña</label>
+                            <input type="password" class="form-control" id="gridContrasena" placeholder="Contraseña">
+                        </div>
+                        
+                        <!-- Segunda fila: Mensaje -->
+                        <div class="col-12">
+                            <label for="gridMensaje" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="gridMensaje" rows="3" placeholder="Mensaje"></textarea>
+                        </div>
+                        
+                        <!-- Tercera fila: Sexo y País -->
+                        <div class="col-md-6">
+                            <label class="form-label d-block">Sexo</label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="gridSexo" id="gridHombre" value="hombre">
+                                <label class="form-check-label" for="gridHombre">Hombre</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="gridSexo" id="gridMujer" value="mujer">
+                                <label class="form-check-label" for="gridMujer">Mujer</label>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="gridPais" class="form-label">País</label>
+                            <select class="form-select" id="gridPais">
+                                <option selected>México</option>
+                                <option value="1">Ecuador</option>
+                                <option value="2">Colombia</option>
+                                <option value="3">Argentina</option>
+                                <option value="4">Chile</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Cuarta fila: Términos y Botón -->
+                        <div class="col-12">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="gridTerminos">
+                                <label class="form-check-label" for="gridTerminos">
+                                    Acepto Términos y Condiciones
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary w-100">Enviar</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            
+            <div class="alert alert-success mt-3" role="alert">
+                <strong>Explicación del Grid:</strong> La clase <code>row</code> crea un contenedor flexible, 
+                <code>col-md-6</code> ocupa 6 columnas (50% del ancho) en pantallas medianas o más grandes, 
+                y <code>col-12</code> ocupa las 12 columnas completas (100% del ancho). 
+                El modificador <code>g-3</code> añade espaciado (gutter) entre las columnas.
+            </div>
+            
+            <!-- Actividad 2: Diseño Responsivo -->
+            <h3 class="step-title">Actividad 2: Diseño Adaptable (Responsive Design)</h3>
+            <p class="text-muted">
+                <strong>Requisito:</strong> En dispositivos pequeños (xs/sm), los elementos ocupan 12 columnas (100%). 
+                En dispositivos medianos o mayores (md+), los elementos tienen su tamaño normal.
+            </p>
+            
+            <!-- Formulario Responsivo -->
+            <div class="formulario-grid">
+                <form>
+                    <div class="row g-3">
+                        <!-- Nombre: 100% en xs/sm, 50% en md+ -->
+                        <div class="col-12 col-md-6">
+                            <label for="respNombre" class="form-label">Nombre</label>
+                            <input type="text" class="form-control" id="respNombre" placeholder="Nombre">
+                        </div>
+                        
+                        <!-- Contraseña: 100% en xs/sm, 50% en md+ -->
+                        <div class="col-12 col-md-6">
+                            <label for="respContrasena" class="form-label">Contraseña</label>
+                            <input type="password" class="form-control" id="respContrasena" placeholder="Contraseña">
+                        </div>
+                        
+                        <!-- Mensaje: Siempre 100% -->
+                        <div class="col-12">
+                            <label for="respMensaje" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="respMensaje" rows="3" placeholder="Mensaje"></textarea>
+                        </div>
+                        
+                        <!-- Sexo: 100% en xs/sm, 50% en md+ -->
+                        <div class="col-12 col-md-6">
+                            <label class="form-label d-block">Sexo</label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="respSexo" id="respHombre" value="hombre">
+                                <label class="form-check-label" for="respHombre">Hombre</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="respSexo" id="respMujer" value="mujer">
+                                <label class="form-check-label" for="respMujer">Mujer</label>
+                            </div>
+                        </div>
+                        
+                        <!-- País: 100% en xs/sm, 50% en md+ -->
+                        <div class="col-12 col-md-6">
+                            <label for="respPais" class="form-label">País</label>
+                            <select class="form-select" id="respPais">
+                                <option selected>México</option>
+                                <option value="1">Ecuador</option>
+                                <option value="2">Colombia</option>
+                                <option value="3">Argentina</option>
+                                <option value="4">Chile</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Términos: Siempre 100% -->
+                        <div class="col-12">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="respTerminos">
+                                <label class="form-check-label" for="respTerminos">
+                                    Acepto Términos y Condiciones
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <!-- Botón: Siempre 100% -->
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary w-100">Enviar</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            
+            <div class="alert alert-warning mt-3" role="alert">
+                <strong>Concepto de Responsive Design:</strong><br>
+                • <code>col-12</code>: En todos los tamaños (xs/sm/md/lg/xl), ocupa 12 columnas (100% del ancho)<br>
+                • <code>col-md-6</code>: En pantallas medianas (≥768px) o mayores, ocupa 6 columnas (50% del ancho)<br>
+                • <code>col-12 col-md-6</code>: Combina ambas clases - 100% en móviles, 50% en tablets/desktop<br><br>
+                <strong>Breakpoints de Bootstrap 5:</strong><br>
+                • xs (&lt;576px): Extra small - Móviles verticales<br>
+                • sm (≥576px): Small - Móviles horizontales<br>
+                • md (≥768px): Medium - Tablets<br>
+                • lg (≥992px): Large - Laptops<br>
+                • xl (≥1200px): Extra large - Monitores grandes<br>
+                • xxl (≥1400px): Extra extra large - Monitores muy grandes
+            </div>
+        </div>
+        
+        <!-- Footer Informativo -->
+        <div class="text-center mt-5 mb-4">
+            <hr>
+            <p class="text-muted">
+                <strong>Laboratorio desarrollado por:</strong> [Tu Nombre] | 
+                <strong>Docente:</strong> Ing. Luis Castillo, Mgtr. | 
+                <strong>Universidad:</strong> ESPE - Sede Santo Domingo
+            </p>
+            <p class="text-muted small">
+                Este laboratorio demuestra el uso de CSS Avanzado con Bootstrap 5, 
+                incluyendo formularios, grid system, y responsive design.
+            </p>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5.3 JS Bundle (incluye Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    
+    <!-- Bootstrap 5.3 JS Bundle (incluye Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- JavaScript Personalizado -->
+    <script src="js/main.js"></script>
+</body>
+</html>

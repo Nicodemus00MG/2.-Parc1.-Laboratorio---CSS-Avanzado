@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="es">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Laboratorio 2 - CSS Avanzado con Bootstrap 5</title>
+
+        <!-- Bootstrap 5.3 CSS -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <!-- Contenedor Principal de Bootstrap -->
+        <div class="container my-5">
+            <h1>Mi Formulario con Bootstrap</h1>
+
+            <form>
+                <!-- Input de Nombre -->
+                <div class="mb-3">
+                    <label for="inputNombre" class="form-label">Nombre Completo</label>
+                    <input type="text" class="form-control" id="inputNombre" placeholder="Ingrese su nombre completo">
+                    <div class="form-text">Este campo es obligatorio.</div>
+                </div>
+
+                <!-- Input de Email -->
+                <div class="mb-3">
+                    <label for="inputEmail" class="form-label">Correo Electrónico</label>
+                    <input type="email" class="form-control" id="inputEmail" placeholder="ejemplo@correo.com">
+                </div>
+
+                <!-- Input de Contraseña -->
+                <div class="mb-3">
+                    <label for="inputPassword" class="form-label">Contraseña</label>
+                    <input type="password" class="form-control" id="inputPassword" placeholder="Ingrese su contraseña">
+                </div>
+
+                <!-- Textarea -->
+                <div class="mb-3">
+                    <label for="textareaMensaje" class="form-label">Mensaje</label>
+                    <textarea class="form-control" id="textareaMensaje" rows="3"
+                        placeholder="Escriba su mensaje aquí..."></textarea>
+                </div>
+                <!-- ===== CHECKBOXES ===== -->
+                <div class="mb-3">
+                    <label class="form-label">Preferencias:</label>
+
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="checkTerminos">
+                        <label class="form-check-label" for="checkTerminos">
+                            Acepto los términos y condiciones
+                        </label>
+                    </div>
+
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="checkNewsletter">
+                        <label class="form-check-label" for="checkNewsletter">
+                            Deseo recibir noticias y actualizaciones
+                        </label>
+                    </div>
+                </div>
+                <!-- ===== RADIO BUTTONS ===== -->
+<div class="mb-3">
+    <!-- ============================================ -->
+<!-- PARTE 2: FORMULARIO INLINE -->
+<!-- ============================================ -->
+<hr class="my-5">
+
+<h2 class="mb-4">Parte 2: Formulario Inline</h2>
+
+<form>
+    <div class="row g-3 align-items-center">
+        <!-- Primer Input -->
+        <div class="col-auto">
+            <label for="inlineNombre" class="visually-hidden">Nombre</label>
+            <input type="text" class="form-control" id="inlineNombre" placeholder="Nombre">
+        </div>
+
+        <!-- Segundo Input -->
+        <div class="col-auto">
+            <label for="inlineApellido" class="visually-hidden">Apellido</label>
+            <input type="text" class="form-control" id="inlineApellido" placeholder="Apellido">
+        </div>
+    </div>
+</form>
+
+    <label class="form-label">Género:</label>
+    
+    <div class="form-check">
+        <input class="form-check-input" type="radio" name="radioGenero" id="radioMasculino" value="masculino">
+        <label class="form-check-label" for="radioMasculino">
+            Masculino
+        </label>
+    </div>
+    
+    <div class="form-check">
+        <input class="form-check-input" type="radio" name="radioGenero" id="radioFemenino" value="femenino">
+        <label class="form-check-label" for="radioFemenino">
+            Femenino
+        </label>
+    </div>
+    
+    <div class="form-check">
+        <input class="form-check-input" type="radio" name="radioGenero" id="radioOtro" value="otro">
+        <label class="form-check-label" for="radioOtro">
+            Otro
+        </label>
+    </div>
+</div>
+<!-- ============================================ -->
+        <!-- PARTE 3: GRUPOS DE INPUTS -->
+        <!-- ============================================ -->
+        <hr class="my-5">
+
+        <h2 class="mb-4">Parte 3: Grupos de Inputs</h2>
+
+        <!-- ========== PASO 1: Input-Group Básico ========== -->
+        <h5 class="mt-4 mb-3 text-primary">Paso 1: Input-Group Básico</h5>
+        <p class="text-muted">Un label y un input que parecen un solo elemento.</p>
+
+        <div class="input-group mb-3">
+            <span class="input-group-text">@</span>
+            <input type="text" class="form-control" placeholder="Usuario">
+        </div>
+
+        <!-- ========== PASO 2: Input-Group-Text Posiciones ========== -->
+        <h5 class="mt-4 mb-3 text-primary">Paso 2: Label Antes y Después del Input</h5>
+        <p class="text-muted">Podemos colocar el texto en diferentes posiciones.</p>
+
+        <!-- Texto ANTES del input -->
+        <label class="form-label">Texto ANTES del input:</label>
+        <div class="input-group mb-3">
+            <span class="input-group-text">https://</span>
+            <input type="text" class="form-control" placeholder="www.ejemplo.com">
+        </div>
+
+        <!-- Texto DESPUÉS del input -->
+        <label class="form-label">Texto DESPUÉS del input:</label>
+        <div class="input-group mb-3">
+            <input type="text" class="form-control" placeholder="Precio">
+            <span class="input-group-text">.00</span>
+        </div>
+
+        <!-- Texto ANTES Y DESPUÉS -->
+        <label class="form-label">Texto ANTES y DESPUÉS:</label>
+        <div class="input-group mb-3">
+            <span class="input-group-text">$</span>
+            <input type="text" class="form-control" placeholder="0.00">
+            <span class="input-group-text">.00</span>
+        </div>
+
+        <!-- ========== PASO 3: Tamaños (sm y lg) ========== -->
+        <h5 class="mt-4 mb-3 text-primary">Paso 3: Manejando Tamaños (sm y lg)</h5>
+        <p class="text-muted">Podemos controlar el tamaño de los input-groups.</p>
+
+        <!-- Tamaño PEQUEÑO (sm) -->
+        <label class="form-label">Tamaño Pequeño (input-group-sm):</label>
+        <div class="input-group input-group-sm mb-3">
+            <span class="input-group-text">Pequeño</span>
+            <input type="text" class="form-control" placeholder="Input pequeño">
+        </div>
+
+        <!-- Tamaño NORMAL (sin modificador) -->
+        <label class="form-label">Tamaño Normal (sin modificador):</label>
+        <div class="input-group mb-3">
+            <span class="input-group-text">Normal</span>
+            <input type="text" class="form-control" placeholder="Input normal">
+        </div>
+
+        <!-- Tamaño GRANDE (lg) -->
+        <label class="form-label">Tamaño Grande (input-group-lg):</label>
+        <div class="input-group input-group-lg mb-3">
+            <span class="input-group-text">Grande</span>
+            <input type="text" class="form-control" placeholder="Input grande">
+        </div>
+
+        <!-- ========== PASO 4: Botones en lugar de Labels ========== -->
+        <h5 class="mt-4 mb-3 text-primary">Paso 4: Elemento de Búsqueda (Botón)</h5>
+        <p class="text-muted">Simulamos un elemento de búsqueda con botón integrado.</p>
+
+        <div class="input-group mb-3">
+            <input type="text" class="form-control" placeholder="Buscar...">
+            <button class="btn btn-outline-primary" type="button">
+                🔍 Buscar
+            </button>
+        </div>
+
+        <!-- Ejemplo adicional con botón al inicio -->
+        <div class="input-group mb-3">
+            <button class="btn btn-outline-secondary" type="button">
+                Filtrar
+            </button>
+            <input type="text" class="form-control" placeholder="Ingrese criterio">
+        </div>
+<!-- Paso 4: Botones en lugar de labels -->
+<h5 class="mt-4 mb-3">Paso 4: Elemento de Búsqueda</h5>
+
+<div class="input-group mb-3">
+    <input type="text" class="form-control" placeholder="Buscar...">
+    <button class="btn btn-outline-primary" type="button">
+        Buscar
+    </button>
+</div>
+                <!-- Botón de Envío -->
+                <button type="submit" class="btn btn-primary">Enviar Formulario</button>
+            </form>
+
+            <!-- ============================================ -->
+        <!-- PARTE 4: MANEJO Y PERSONALIZACIÓN -->
+        <!-- ============================================ -->
+        <hr class="my-5">
+
+        <h2 class="mb-4 text-center">PARTE 4: Manejo y Personalización</h2>
+
+        <!-- ========================================== -->
+        <!-- PASO 1: Habilitados y Deshabilitados -->
+        <!-- ========================================== -->
+        <div class="card mb-4">
+            <div class="card-header bg-primary text-white">
+                <h5 class="mb-0">Paso 1: Checkbox y Radio Buttons Habilitados y Deshabilitados</h5>
+            </div>
+            <div class="card-body">
+                
+                <!-- CHECKBOXES: Habilitado vs Deshabilitado -->
+                <h6 class="fw-bold text-primary">A) Checkboxes:</h6>
+                <p class="text-muted small">Mediante dos elementos checkbox ejemplificamos habilitado y deshabilitado.</p>
+                
+                <div class="mb-4">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="checkHabilitado" checked>
+                        <label class="form-check-label" for="checkHabilitado">
+                            ✅ Checkbox Habilitado (puede ser marcado/desmarcado)
+                        </label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="checkDeshabilitado" disabled>
+                        <label class="form-check-label" for="checkDeshabilitado">
+                            ❌ Checkbox Deshabilitado (no se puede interactuar)
+                        </label>
+                    </div>
+                </div>
+
+                <!-- RADIO BUTTONS: Habilitado vs Deshabilitado -->
+                <h6 class="fw-bold text-primary">B) Radio Buttons:</h6>
+                <p class="text-muted small">Mediante dos elementos radio ejemplificamos habilitado y deshabilitado.</p>
+                
+                <div class="mb-3">
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="radioEstado" id="radioHabilitado" checked>
+                        <label class="form-check-label" for="radioHabilitado">
+                            ✅ Radio Button Habilitado (puede ser seleccionado)
+                        </label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="radioEstado" id="radioDeshabilitado" disabled>
+                        <label class="form-check-label" for="radioDeshabilitado">
+                            ❌ Radio Button Deshabilitado (no se puede seleccionar)
+                        </label>
+                    </div>
+                </div>
+
+                <div class="alert alert-info">
+                    <strong>💡 Concepto:</strong> El atributo <code>disabled</code> hace que el elemento no sea interactivo. 
+                    Bootstrap automáticamente aplica opacidad reducida y cursor "not-allowed".
+                </div>
+            </div>
+            <!-- ========================================== -->
+        <!-- PASO 2: Checkbox y Radio Buttons Inline -->
+        <!-- ========================================== -->
+        <div class="card mb-4">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0">Paso 2: Checkbox y Radio Buttons Inline</h5>
+            </div>
+            <div class="card-body">
+                <p class="text-muted">Usando la clase <code>form-check-inline</code> creamos checkbox y radio buttons inline.</p>
+
+                <!-- CHECKBOXES INLINE -->
+                <h6 class="fw-bold text-success">A) Checkboxes Inline:</h6>
+                <div class="mb-4">
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="checkbox" id="checkInline1" value="opcion1">
+                        <label class="form-check-label" for="checkInline1">Opción 1</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="checkbox" id="checkInline2" value="opcion2">
+                        <label class="form-check-label" for="checkInline2">Opción 2</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="checkbox" id="checkInline3" value="opcion3">
+                        <label class="form-check-label" for="checkInline3">Opción 3</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="checkbox" id="checkInline4" value="opcion4">
+                        <label class="form-check-label" for="checkInline4">Opción 4</label>
+                    </div>
+                </div>
+
+                <!-- RADIO BUTTONS INLINE -->
+                <h6 class="fw-bold text-success">B) Radio Buttons Inline:</h6>
+                <div class="mb-3">
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="radioInline" id="radioInline1" value="a">
+                        <label class="form-check-label" for="radioInline1">Opción A</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="radioInline" id="radioInline2" value="b">
+                        <label class="form-check-label" for="radioInline2">Opción B</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="radioInline" id="radioInline3" value="c">
+                        <label class="form-check-label" for="radioInline3">Opción C</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="radioInline" id="radioInline4" value="d">
+                        <label class="form-check-label" for="radioInline4">Opción D</label>
+                    </div>
+                </div>
+
+                <div class="alert alert-success">
+                    <strong>💡 Concepto:</strong> La clase <code>form-check-inline</code> cambia el display a inline-block, 
+                    organizando los elementos horizontalmente. Ideal para opciones cortas.
+                </div>
+            </div>
+        </div>
+        <!-- ========================================== -->
+        <!-- PASO 3: Personalización de Checkbox (Switches) -->
+        <!-- ========================================== -->
+        <div class="card mb-4">
+            <div class="card-header bg-warning text-dark">
+                <h5 class="mb-0">Paso 3: Personalización de Checkbox</h5>
+            </div>
+            <div class="card-body">
+                <p class="text-muted">En Bootstrap 5, usamos <code>form-switch</code> para crear checkboxes personalizados estilo toggle (switches).</p>
+                <p class="text-muted small"><em>Nota: Las clases <code>custom-control</code> y <code>custom-checkbox</code> eran de Bootstrap 4. 
+                En Bootstrap 5 usamos <code>form-switch</code>.</em></p>
+
+                <h6 class="fw-bold text-warning">Switches Personalizados:</h6>
+                
+                <div class="mb-3">
+                    <div class="form-check form-switch">
+                        <input class="form-check-input" type="checkbox" id="switchPersonalizado1" checked>
+                        <label class="form-check-label" for="switchPersonalizado1">
+                            🟢 Switch Activado (ON) - Notificaciones habilitadas
+                        </label>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <div class="form-check form-switch">
+                        <input class="form-check-input" type="checkbox" id="switchPersonalizado2">
+                        <label class="form-check-label" for="switchPersonalizado2">
+                            ⚫ Switch Desactivado (OFF) - Modo oscuro deshabilitado
+                        </label>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <div class="form-check form-switch">
+                        <input class="form-check-input" type="checkbox" id="switchPersonalizado3" checked>
+                        <label class="form-check-label" for="switchPersonalizado3">
+                            🟢 Sincronización automática
+                        </label>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <div class="form-check form-switch">
+                        <input class="form-check-input" type="checkbox" id="switchPersonalizado4">
+                        <label class="form-check-label" for="switchPersonalizado4">
+                            ⚫ Ubicación GPS
+                        </label>
+                    </div>
+                </div>
+
+                <div class="alert alert-warning">
+                    <strong>💡 Concepto:</strong> Los switches (<code>form-switch</code>) son perfectos para opciones ON/OFF. 
+                    Proporcionan una mejor experiencia visual que los checkboxes tradicionales para configuraciones.
+                </div>
+            </div>
+        </div>
+        <!-- ========================================== -->
+        <!-- PASO 4: Personalizar Radio Buttons -->
+        <!-- ========================================== -->
+        <div class="card mb-4">
+            <div class="card-header bg-info text-white">
+                <h5 class="mb-0">Paso 4: Personalizar Radio Buttons</h5>
+            </div>
+            <div class="card-body">
+                <p class="text-muted">Creamos radio buttons personalizados y también en formato inline.</p>
+
+                <!-- A) Radio Buttons Personalizados (vertical) -->
+                <h6 class="fw-bold text-info">A) Radio Buttons Personalizados (Vertical):</h6>
+                <p class="text-muted small">Usando las clases estándar de Bootstrap 5 para radio buttons.</p>
+                
+                <div class="mb-4">
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="radioPersonalizado" id="radioCustom1" value="opcion1" checked>
+                        <label class="form-check-label" for="radioCustom1">
+                            ⭐ Primera Opción (Seleccionada por defecto)
+                        </label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="radioPersonalizado" id="radioCustom2" value="opcion2">
+                        <label class="form-check-label" for="radioCustom2">
+                            ⚪ Segunda Opción
+                        </label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="radioPersonalizado" id="radioCustom3" value="opcion3">
+                        <label class="form-check-label" for="radioCustom3">
+                            ⚪ Tercera Opción
+                        </label>
+                    </div>
+                </div>
+
+                <!-- B) Radio Buttons Inline -->
+                <h6 class="fw-bold text-info">B) Radio Buttons Personalizados Inline:</h6>
+                <p class="text-muted small">Creamos dos radio buttons más y los hacemos inline.</p>
+                
+                <div class="mb-3">
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="radioCustomInline" id="radioCustomInline1" value="si">
+                        <label class="form-check-label" for="radioCustomInline1">
+                            👍 Sí
+                        </label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="radioCustomInline" id="radioCustomInline2" value="no">
+                        <label class="form-check-label" for="radioCustomInline2">
+                            👎 No
+                        </label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="radioCustomInline" id="radioCustomInline3" value="tal-vez">
+                        <label class="form-check-label" for="radioCustomInline3">
+                            🤔 Tal Vez
+                        </label>
+                    </div>
+                </div>
+
+                <!-- C) Ejemplo adicional: Calificación -->
+                <h6 class="fw-bold text-info">C) Ejemplo: Sistema de Calificación:</h6>
+                <div class="mb-3">
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="calificacion" id="cal1" value="1">
+                        <label class="form-check-label" for="cal1">⭐</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="calificacion" id="cal2" value="2">
+                        <label class="form-check-label" for="cal2">⭐⭐</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="calificacion" id="cal3" value="3">
+                        <label class="form-check-label" for="cal3">⭐⭐⭐</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="calificacion" id="cal4" value="4">
+                        <label class="form-check-label" for="cal4">⭐⭐⭐⭐</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="calificacion" id="cal5" value="5">
+                        <label class="form-check-label" for="cal5">⭐⭐⭐⭐⭐</label>
+                    </div>
+                </div>
+
+                <div class="alert alert-info">
+                    <strong>💡 Concepto:</strong> Los radio buttons siempre deben compartir el mismo <code>name</code> para funcionar como grupo. 
+                    Solo uno puede estar seleccionado a la vez. La clase <code>form-check-inline</code> los organiza horizontalmente.
+                </div>
+            </div>
+        </div>
+        <!-- ========================================== -->
+        <!-- PASO 5: Personalizar Selects -->
+        <!-- ========================================== -->
+        <div class="card mb-4">
+            <div class="card-header bg-danger text-white">
+                <h5 class="mb-0">Paso 5: Personalizar Selects</h5>
+            </div>
+            <div class="card-body">
+                <p class="text-muted">Usando la clase <code>form-select</code> creamos selects personalizados con diferentes tamaños.</p>
+                <p class="text-muted small"><em>Nota: La clase <code>custom-select</code> era de Bootstrap 4. 
+                En Bootstrap 5 usamos <code>form-select</code>.</em></p>
+
+                <!-- A) Select Personalizado Normal -->
+                <h6 class="fw-bold text-danger">A) Select Personalizado (Tamaño Normal):</h6>
+                <p class="text-muted small">Usando la clase <code>form-select</code> para un elemento personalizado.</p>
+                
+                <div class="mb-4">
+                    <label for="selectPersonalizado" class="form-label">Seleccione su país:</label>
+                    <select class="form-select" id="selectPersonalizado">
+                        <option selected>Seleccione una opción...</option>
+                        <option value="1">🇪🇨 Ecuador</option>
+                        <option value="2">🇨🇴 Colombia</option>
+                        <option value="3">🇵🇪 Perú</option>
+                        <option value="4">🇨🇱 Chile</option>
+                        <option value="5">🇦🇷 Argentina</option>
+                        <option value="6">🇧🇷 Brasil</option>
+                    </select>
+                </div>
+
+                <!-- B) Select Pequeño -->
+                <h6 class="fw-bold text-danger">B) Select Pequeño (form-select-sm):</h6>
+                <p class="text-muted small">Creamos un elemento personalizado con tamaño pequeño.</p>
+                
+                <div class="mb-4">
+                    <label for="selectSmall" class="form-label">Nivel de estudio:</label>
+                    <select class="form-select form-select-sm" id="selectSmall">
+                        <option selected>Seleccione...</option>
+                        <option value="1">Secundaria</option>
+                        <option value="2">Técnico</option>
+                        <option value="3">Universitario</option>
+                        <option value="4">Maestría</option>
+                        <option value="5">Doctorado</option>
+                    </select>
+                </div>
+
+                <!-- C) Select Grande -->
+                <h6 class="fw-bold text-danger">C) Select Grande (form-select-lg):</h6>
+                <p class="text-muted small">Creamos otro elemento personalizado con tamaño grande.</p>
+                
+                <div class="mb-4">
+                    <label for="selectLarge" class="form-label">Tamaño de la empresa:</label>
+                    <select class="form-select form-select-lg" id="selectLarge">
+                        <option selected>Seleccione...</option>
+                        <option value="1">Pequeña (1-10 empleados)</option>
+                        <option value="2">Mediana (11-50 empleados)</option>
+                        <option value="3">Grande (51-200 empleados)</option>
+                        <option value="4">Empresa (200+ empleados)</option>
+                    </select>
+                </div>
+
+                <!-- Comparación de Tamaños -->
+                <div class="alert alert-danger">
+                    <h6 class="alert-heading">📊 Comparación de Tamaños:</h6>
+                    <table class="table table-sm table-bordered mt-2">
+                        <thead>
+                            <tr>
+                                <th>Clase</th>
+                                <th>Altura</th>
+                                <th>Font-size</th>
+                                <th>Uso</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><code>form-select-sm</code></td>
+                                <td>~31px</td>
+                                <td>0.875rem (14px)</td>
+                                <td>Formularios compactos</td>
+                            </tr>
+                            <tr>
+                                <td><code>form-select</code></td>
+                                <td>~38px</td>
+                                <td>1rem (16px)</td>
+                                <td>Uso general</td>
+                            </tr>
+                            <tr>
+                                <td><code>form-select-lg</code></td>
+                                <td>~48px</td>
+                                <td>1.25rem (20px)</td>
+                                <td>Énfasis/Accesibilidad</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- RESUMEN FINAL -->
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            <h5 class="alert-heading">🎉 ¡Felicidades! Has completado la PARTE 4</h5>
+            <hr>
+            <p class="mb-0">
+                ✅ Paso 1: Elementos habilitados y deshabilitados<br>
+                ✅ Paso 2: Elementos inline<br>
+                ✅ Paso 3: Switches personalizados<br>
+                ✅ Paso 4: Radio buttons personalizados<br>
+                ✅ Paso 5: Selects con diferentes tamaños
+            </p>
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+        <!-- ============================================ -->
+        <!-- SECCIÓN DE PREGUNTAS/ACTIVIDADES -->
+        <!-- ============================================ -->
+        <hr class="my-5">
+
+        <div class="text-center mb-4">
+            <h2 class="display-4">SECCIÓN DE PREGUNTAS/ACTIVIDADES</h2>
+            <p class="lead text-muted">Aplicación del Sistema Grid de Bootstrap 5</p>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- ACTIVIDAD 1: Formulario con Grid -->
+        <!-- ========================================== -->
+        <div class="card mb-5 shadow">
+            <div class="card-header bg-primary text-white">
+                <h4 class="mb-0">1. Usando los conceptos de grid hacer que le formulario creado en la primera parte quede de la siguiente manera</h4>
+            </div>
+            <div class="card-body">
+                
+                <form class="border border-2 border-primary p-4 rounded bg-light">
+                    <div class="row g-3">
+
+                        <!-- NOMBRE y CONTRASEÑA -->
+                        <div class="col-12 col-md-6">
+                            <label for="gridNombre" class="form-label">Nombre</label>
+                            <input type="text" class="form-control" id="gridNombre" placeholder="Nombre">
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <label for="gridContrasena" class="form-label">Contraseña</label>
+                            <input type="password" class="form-control" id="gridContrasena" placeholder="Contraseña">
+                        </div>
+
+                        <!-- MENSAJE -->
+                        <div class="col-12">
+                            <label for="gridMensaje" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="gridMensaje" rows="3"></textarea>
+                        </div>
+
+                        <!-- SEXO y PAÍS -->
+                        <div class="col-12 col-md-6">
+                            <label class="form-label d-block">Sexo</label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="gridSexo" id="gridHombre">
+                                <label class="form-check-label" for="gridHombre">Hombre</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="gridSexo" id="gridMujer">
+                                <label class="form-check-label" for="gridMujer">Mujer</label>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <label for="gridPais" class="form-label">País</label>
+                            <select class="form-select" id="gridPais">
+                                <option selected>México</option>
+                                <option>Ecuador</option>
+                                <option>Colombia</option>
+                            </select>
+                        </div>
+
+                        <!-- TÉRMINOS -->
+                        <div class="col-12">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="gridTerminos">
+                                <label class="form-check-label" for="gridTerminos">
+                                    Acepto Términos y Condiciones
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- BOTÓN -->
+                        <div class="col-12 text-center">
+                            <button type="submit" class="btn btn-primary btn-lg px-5">Enviar</button>
+                        </div>
+
+                    </div>
+                </form>
+
+            </div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- ACTIVIDAD 2: Diseño Responsivo -->
+        <!-- ========================================== -->
+        <div class="card mb-5 shadow">
+            <div class="card-header bg-success text-white">
+                <h4 class="mb-0">2. Hacer que el diseño se adapte al tamaño del dispositivo de la siguiente manera:</h4>
+            </div>
+            <div class="card-body">
+
+                <!-- PARTE A: Móvil -->
+                <h5 class="text-primary mb-3">
+                    a) Cuando se tengan tamaños de dispositivos pequeños y extrapequeños los elementos del formulario abarquen las 12 columnas
+                </h5>
+
+                <div class="card border-warning mb-4" style="max-width: 400px; margin: 0 auto;">
+                    <div class="card-header bg-warning">
+                        <strong>Vista Móvil (xs, sm) - Elementos apilados</strong>
+                    </div>
+                    <div class="card-body">
+                        <form class="bg-light p-3 rounded">
+                            <div class="row g-3">
+                                <div class="col-12">
+                                    <label class="form-label">Nombre</label>
+                                    <input type="text" class="form-control" placeholder="Nombre">
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Contraseña</label>
+                                    <input type="password" class="form-control" placeholder="Contraseña">
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Mensaje</label>
+                                    <textarea class="form-control" rows="2"></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Sexo</label>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="movSexo" id="movH">
+                                        <label class="form-check-label" for="movH">Hombre</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="movSexo" id="movM">
+                                        <label class="form-check-label" for="movM">Mujer</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">País</label>
+                                    <select class="form-select">
+                                        <option>México</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="movTer">
+                                        <label class="form-check-label" for="movTer">Acepto Términos y Condiciones</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <button class="btn btn-primary w-100">Enviar</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <hr class="my-4">
+
+                <!-- PARTE B: Desktop -->
+                <h5 class="text-primary mb-3">
+                    b) Cuando se tengan tamaños de dispositivos desde mediano para arriba, los elementos del formulario tengan su tamaño normal
+                </h5>
+
+                <div class="card border-info mb-4">
+                    <div class="card-header bg-info text-white">
+                        <strong>Vista Desktop (md, lg, xl) - Distribución en columnas</strong>
+                    </div>
+                    <div class="card-body">
+                        <form class="bg-light p-4 rounded">
+                            <div class="row g-3">
+                                <div class="col-12 col-md-6">
+                                    <label class="form-label">Nombre</label>
+                                    <input type="text" class="form-control" placeholder="Nombre">
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <label class="form-label">Contraseña</label>
+                                    <input type="password" class="form-control" placeholder="Contraseña">
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Mensaje</label>
+                                    <textarea class="form-control" rows="3"></textarea>
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <label class="form-label">Sexo</label>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="deskSexo" id="deskH">
+                                        <label class="form-check-label" for="deskH">Hombre</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="deskSexo" id="deskM">
+                                        <label class="form-check-label" for="deskM">Mujer</label>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <label class="form-label">País</label>
+                                    <select class="form-select">
+                                        <option>México</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="deskTer">
+                                        <label class="form-check-label" for="deskTer">Acepto Términos y Condiciones</label>
+                                    </div>
+                                </div>
+                                <div class="col-12 text-center">
+                                    <button class="btn btn-primary px-5">Enviar</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- TABLA EXPLICATIVA -->
+                <div class="card border-dark">
+                    <div class="card-header bg-dark text-white">
+                        <h5 class="mb-0">📊 Tabla de Clases Responsivas</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="table-responsive">
+                            <table class="table table-bordered table-striped">
+                                <thead class="table-dark">
+                                    <tr>
+                                        <th>Elemento</th>
+                                        <th>Clases Usadas</th>
+                                        <th>Móvil (&lt; 768px)</th>
+                                        <th>Desktop (≥ 768px)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Nombre</td>
+                                        <td><code>col-12 col-md-6</code></td>
+                                        <td>100% ancho</td>
+                                        <td>50% ancho</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Contraseña</td>
+                                        <td><code>col-12 col-md-6</code></td>
+                                        <td>100% ancho</td>
+                                        <td>50% ancho</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Mensaje</td>
+                                        <td><code>col-12</code></td>
+                                        <td>100% ancho</td>
+                                        <td>100% ancho</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Sexo</td>
+                                        <td><code>col-12 col-md-6</code></td>
+                                        <td>100% ancho</td>
+                                        <td>50% ancho</td>
+                                    </tr>
+                                    <tr>
+                                        <td>País</td>
+                                        <td><code>col-12 col-md-6</code></td>
+                                        <td>100% ancho</td>
+                                        <td>50% ancho</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- RESUMEN FINAL -->
+        <div class="alert alert-success alert-dismissible fade show shadow" role="alert">
+            <h4 class="alert-heading">✅ Actividades Completadas</h4>
+            <hr>
+            <p><strong>Actividad 1:</strong> Formulario con Grid implementado ✓</p>
+            <p><strong>Actividad 2:</strong> Diseño responsivo funcionando ✓</p>
+            <p class="mb-0"><em>💡 Tip: Redimensiona la ventana del navegador para ver el comportamiento responsivo en acción.</em></p>
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+        </div>
+        </div>
+
+        <!-- Bootstrap 5.3 JS Bundle -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+
+</html>

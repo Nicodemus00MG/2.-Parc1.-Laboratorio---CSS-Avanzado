@@ -1,0 +1,308 @@
+/* ============================================
+   LABORATORIO 2 - CSS AVANZADO
+   Estilos Personalizados
+   Autor: [Tu Nombre]
+   Fecha: Noviembre 2024
+   ============================================ */
+
+/* ===== VARIABLES CSS ===== */
+:root {
+    --primary-color: #667eea;
+    --secondary-color: #764ba2;
+    --success-color: #48bb78;
+    --danger-color: #f56565;
+    --warning-color: #ed8936;
+    --info-color: #4299e1;
+    --light-gray: #f8f9fa;
+    --border-radius: 10px;
+    --box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    --transition: all 0.3s ease;
+}
+
+/* ===== RESET Y BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--light-gray);
+    line-height: 1.6;
+    color: #333;
+}
+
+/* ===== ENCABEZADO DEL LABORATORIO ===== */
+.lab-header {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    color: white;
+    padding: 30px 0;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.lab-header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.lab-header .lead {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* ===== HEADERS DE SECCIÓN ===== */
+.section-header {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    color: white;
+    padding: 20px;
+    border-radius: var(--border-radius);
+    margin: 30px 0 20px 0;
+    box-shadow: var(--box-shadow);
+    transition: var(--transition);
+}
+
+.section-header:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.section-header h2 {
+    margin: 0;
+    font-size: 1.75rem;
+    font-weight: 600;
+}
+
+/* ===== CONTENEDORES DE PARTES ===== */
+.parte-container {
+    background: white;
+    padding: 30px;
+    border-radius: var(--border-radius);
+    margin-bottom: 30px;
+    box-shadow: var(--box-shadow);
+    transition: var(--transition);
+}
+
+.parte-container:hover {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+/* ===== TÍTULOS DE PASOS ===== */
+.step-title {
+    color: var(--primary-color);
+    font-weight: 700;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    border-left: 4px solid var(--primary-color);
+    padding-left: 15px;
+    font-size: 1.3rem;
+}
+
+/* ===== FORMULARIOS ===== */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.25rem rgba(102, 126, 234, 0.25);
+}
+
+.form-check-input:checked {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.25rem rgba(102, 126, 234, 0.25);
+}
+
+/* ===== BOTONES PERSONALIZADOS ===== */
+.btn-primary {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    border: none;
+    transition: var(--transition);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(102, 126, 234, 0.4);
+    background: linear-gradient(135deg, var(--secondary-color) 0%, var(--primary-color) 100%);
+}
+
+.btn-primary:focus,
+.btn-primary:active {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    box-shadow: 0 0 0 0.25rem rgba(102, 126, 234, 0.5);
+}
+
+/* ===== INPUT GROUPS ===== */
+.input-group-text {
+    background-color: #e9ecef;
+    border-color: #ced4da;
+    transition: var(--transition);
+}
+
+.input-group:focus-within .input-group-text {
+    background-color: rgba(102, 126, 234, 0.1);
+    border-color: var(--primary-color);
+}
+
+/* ===== FORMULARIO CON GRID ===== */
+.formulario-grid {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: var(--transition);
+}
+
+.formulario-grid:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* ===== ALERTS Y MENSAJES ===== */
+.alert {
+    border-radius: var(--border-radius);
+    border-left: 4px solid;
+    box-shadow: var(--box-shadow);
+}
+
+.alert-info {
+    border-left-color: var(--info-color);
+}
+
+.alert-success {
+    border-left-color: var(--success-color);
+}
+
+.alert-warning {
+    border-left-color: var(--warning-color);
+}
+
+/* ===== CÓDIGO Y TEXTO TÉCNICO ===== */
+code {
+    background-color: rgba(102, 126, 234, 0.1);
+    color: var(--primary-color);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9em;
+}
+
+.form-text code {
+    background-color: rgba(102, 126, 234, 0.15);
+}
+
+/* ===== FOOTER INFORMATIVO ===== */
+.lab-footer {
+    margin-top: 50px;
+    padding: 30px 0;
+    border-top: 2px solid #dee2e6;
+    text-align: center;
+}
+
+.lab-footer p {
+    margin-bottom: 10px;
+    color: #6c757d;
+}
+
+/* ===== ANIMACIONES ===== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.parte-container {
+    animation: fadeIn 0.6s ease-out;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+    .lab-header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .lab-header .lead {
+        font-size: 1rem;
+    }
+    
+    .section-header h2 {
+        font-size: 1.3rem;
+    }
+    
+    .parte-container {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .lab-header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .step-title {
+        font-size: 1.1rem;
+    }
+}
+
+/* ===== UTILIDADES PERSONALIZADAS ===== */
+.text-gradient {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.border-gradient {
+    border: 2px solid transparent;
+    background-image: linear-gradient(white, white), 
+                      linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+}
+
+/* ===== SCROLL SUAVE ===== */
+html {
+    scroll-behavior: smooth;
+}
+
+/* ===== SELECCIÓN DE TEXTO ===== */
+::selection {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+::-moz-selection {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* ===== FOCUS VISIBLE ===== */
+*:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+/* ===== PRINT STYLES ===== */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    
+    .section-header {
+        background: white !important;
+        color: black !important;
+        border: 2px solid black;
+    }
+    
+    .parte-container {
+        break-inside: avoid;
+    }
+}
